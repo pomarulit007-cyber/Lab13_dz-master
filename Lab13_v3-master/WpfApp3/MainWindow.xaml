@@ -1,0 +1,65 @@
+﻿<Window x:Class="QuoteApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Цитатник Стегхема и Ко" 
+        Height="400" 
+        Width="500" 
+        WindowStartupLocation="CenterScreen"
+        Background="Black">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        
+        <TextBlock Grid.Row="0"
+                   Text="Цитатник Стетхема и Ко"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20" Foreground="White"/>
+
+        
+        <Border Grid.Row="1"
+                Background="Black"
+                BorderBrush="#FFCCCCCC"
+                BorderThickness="1"
+                CornerRadius="10"
+                Padding="20"
+                Margin="0,0,0,20">
+            <TextBlock x:Name="QuoteText"
+                       Text="Нажми кнопку, чтобы получить дозу брутальности"
+                       FontSize="18"
+                       FontStyle="Italic"
+                       TextWrapping="Wrap"
+                       TextAlignment="Center"
+                       VerticalAlignment="Center" Foreground="White"/>
+        </Border>
+
+        
+        <TextBlock Grid.Row="2"
+                   Text="Когда Стетхем говорит, мир замирает..."
+                   FontSize="14"
+                   Foreground="#FFB7B7B7"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+        
+        <Button Grid.Row="3"
+                x:Name="NewQuoteButton"
+                Content="Новая цитата"
+                Click="NewQuoteButton_Click"
+                FontSize="16"
+                Background="#FF2D2D2D"
+                Foreground="White"
+                Padding="20,10"
+                HorizontalAlignment="Center"/>
+    </Grid>
+</Window>
